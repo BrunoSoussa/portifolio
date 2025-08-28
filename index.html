@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cartão Eletrônico — Bruno da Silva</title>
+  <meta name="description" content="Cartão de visita eletrônico e site pessoal de Bruno da Silva." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#7c3aed;--glass:rgba(255,255,255,0.04)}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#071022 0%, #08111a 60%);color:#e6eef8}
+    .wrap{max-width:1000px;margin:32px auto;padding:20px}
+
+    .card{display:grid;grid-template-columns:300px 1fr;gap:20px;background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));border-radius:14px;padding:18px;align-items:center;box-shadow:0 6px 30px rgba(2,6,23,0.7)}
+    .avatar{width:100%;height:220px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#3b82f6);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:28px}
+    .meta h1{margin:0;font-size:22px}
+    .meta p{margin:6px 0;color:var(--muted)}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .chip{background:var(--glass);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+
+    .btn{display:inline-flex;gap:8px;align-items:center;padding:10px 14px;border-radius:10px;border:0;background:linear-gradient(90deg,var(--accent),#06b6d4);color:white;cursor:pointer;text-decoration:none}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:#e6eef8}
+
+    .sections{padding:6px}
+    section{margin-bottom:18px;background:rgba(255,255,255,0.02);padding:14px;border-radius:10px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+    .skill{background:rgba(255,255,255,0.03);padding:10px;border-radius:8px}
+
+    .footer{padding:10px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media (max-width:800px){.card{grid-template-columns:1fr}.avatar{height:140px}}
+
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div>
+        <div class="avatar">BS</div>
+        <div style="margin-top:10px;display:flex;gap:8px">
+          <a class="btn" href="mailto:bruno.silva@gmail.com">✉️ Contato</a>
+          <a class="ghost btn" href="BrunoDaSilva.vcf" download>⬇️ vCard</a>
+        </div>
+      </div>
+      <div class="meta">
+        <h1>Bruno da Silva</h1>
+        <p>Analista de Dados | Cientista de Dados</p>
+        <p class="muted">Parnaíba, Brasil</p>
+        <div class="chips">
+          <a href="https://github.com/brunoodasilva" class="chip" target="_blank">GitHub</a>
+          <a href="https://linkedin.com/in/brunoodasilva" class="chip" target="_blank">LinkedIn</a>
+        </div>
+        <div style="margin-top:12px">Profissional com experiência em Machine Learning, Visão Computacional e desenvolvimento de produtos de dados.</div>
+      </div>
+    </div>
+
+    <div class="sections">
+      <section>
+        <h3>Sobre</h3>
+        <p>Sou Bruno da Silva, Analista de Dados Júnior com experiência em Machine Learning, Visão Computacional e desenvolvimento de soluções de dados aplicadas a problemas de negócio. Atuo no desenvolvimento de produtos de dados, análise estatística e criação de pipelines eficientes.</p>
+      </section>
+
+      <section>
+        <h3>Habilidades</h3>
+        <div class="grid">
+          <div class="skill">Python</div>
+          <div class="skill">Machine Learning</div>
+          <div class="skill">Deep Learning</div>
+          <div class="skill">Visão Computacional</div>
+          <div class="skill">SQL</div>
+          <div class="skill">FastAPI</div>
+          <div class="skill">Flask</div>
+          <div class="skill">Streamlit</div>
+          <div class="skill">Power BI</div>
+          <div class="skill">Tableau</div>
+        </div>
+      </section>
+
+      <section>
+        <h3>Projetos</h3>
+        <div>
+          <strong>Diagnóstico de Doenças Foliares</strong>
+          <div class="muted">Projeto de Redes Neurais Convolucionais selecionado no Campus Mobile 2024 da Claro.</div>
+        </div>
+        <br>
+        <div>
+          <strong>Classificação de Câncer de Pele</strong>
+          <div class="muted">Algoritmo de Deep Learning desenvolvido para a Tutivision, atraindo mais de R$ 60.000 em investimentos.</div>
+        </div>
+        <br>
+        <div>
+          <strong>OMR (Optical Mark Recognition)</strong>
+          <div class="muted">Sistema para leitura e correção automática de gabaritos de provas a partir de imagens usando OpenCV.</div>
+        </div>
+      </section>
+
+      <section>
+        <h3>Contato</h3>
+        <p>Entre em contato pelo e-mail: <a href="mailto:bruno.silva@gmail.com">bruno.silva@gmail.com</a></p>
+      </section>
+    </div>
+
+    <div class="footer">© 2025 Bruno da Silva — Todos os direitos reservados</div>
+  </div>
+</body>
+</html>
